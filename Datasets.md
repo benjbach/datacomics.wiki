@@ -6,4 +6,13 @@ The below links provide extensive data sets and visualizations.
 * Our world in data: https://ourworldindata.org
 * European Population: https://en.wikipedia.org/wiki/Demographics_of_Europe
 * Languages in Europe: https://en.wikipedia.org/wiki/Languages_of_Europe
-* European History: http://www.euratlas.net/history/europe/
+* European History: http://www.euratlas.net/history/europe
+* Babyname Voyager (common babynames over time): ttp://www.babynamewizard.com/voyager#prefix=&sw=both&exact=false
+* Most commonly spoken languages in the US: http://www.slate.com/articles/arts/culturebox/2014/05/language_map_what_s_the_most_popular_language_in_your_state.html
+* World Inequality index https: www.theguardian.com/inequality/datablog/2017/apr/26/inequality-index-where-are-the-worlds-most-unequal-countries
+* What the world would look like if all the Ice Melted: http://www.nationalgeographic.com/magazine/2013/09/rising-seas-ice-melt-new-shoreline-maps
+* How Britain Voted https://www.nytimes.com/interactive/2017/06/08/world/europe/british-general-election-results-analysis.html 
+What’s really warming the world? https://www.bloomberg.com/graphics/2015-whats-warming-the-world
+* The water we eat: http://thewaterweeat.com
+* Global income distribution: https://www.gapminder.org/videos/gapmindervideos/gapcast-4-globalization/
+
