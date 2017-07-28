@@ -1,7 +1,8 @@
 ## CO2 Emmissions
 
-I am coming back from Boston to Paris. This is 5500km in just 6h. That journey produced approximately 1t of CO2 for every passenger in the airplane (https://www.atmosfair.de/en/kompensieren?gclid=EAIaIQobChMI7NrXzMWr1QIVNjPTCh3h6gr-EAAYBCAAEgIQofD_BwE). In 2016, I traveled 110,900 km by airplane. This is roughly 3 times around the globe. In total, this travels produced an amount of 23 tons of CO2. 
+I am coming back from Boston to Paris. This is 5500km in just 6h. That journey produced approximately 1t of CO2 for every passenger in the airplane [1]. In 2016, I traveled 110,900 km by airplane. This is roughly 3 times around the globe. In total, this travels produced an amount of 23 tons of CO2. 
 
+[1] CO2 calculators: https://www.atmosfair.de/en/kompensieren, http://uic.org/ecopassenger
 
 ## Uganda Aid Program
 
