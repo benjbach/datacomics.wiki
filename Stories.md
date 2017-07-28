@@ -1,3 +1,8 @@
+## Sleeping Patterns
+
+My name is Zezhong and I slept 47 hours and 46 minutes last week. This week I spent 28% of my time on sleeping. That is an average of 6.8 hours per day. That doesn’t so bad. But, on average I went to bed at 1:35 AM! Monday I slept at 1:20 and woke up at 7:50 AM. Tuesday I slept at 12:46 AM but had trouble falling asleep. I woke up at 7:50 AM that day. Wednesday I slept at 2:13 AM and woke up at 8:09 AM. On Thursday I slept from 1:03 to 8:00 AM. On Friday I slept at 1:07 and woke up at 8:03 AM. On Saturday I slept from 0:13 AM to 7:57 AM. On Sunday I slept at 4:20 AM and woke up at 11:00 AM. There was a lack of deep sleep as well: only 17% of my sleep was deep, 74% light, and 7% dream. On the bright side, I did go swimming in the morning every day. But you may wonder, what about on Sunday? The swimming pools opens at 11 on Sunday, which is why I slept in. 
+
+
 ## CO2 Emmissions
 
 I am coming back from Boston to Paris. This is 5500km in just 6h. That journey produced approximately 1t of CO2 for every passenger in the airplane [1]. In 2016, I traveled 110,900 km by airplane. This is roughly 3 times around the globe. In total, this travels produced an amount of 23 tons of CO2. With a world population of more than 7,000,000,000  (7 billion), and a C02 production of 35,000,000,000 (35 billion), that leaves an average annual emission of 5 tons per person on earth. 
