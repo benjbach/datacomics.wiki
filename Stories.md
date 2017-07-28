@@ -39,5 +39,5 @@ Like the most Ugandans, the 14-year-old girl lives in a rural area, in a situati
 
 Here is my pretty picture: 
 
-[Data comic example](https://benjbach.github.io/datacomics/example/屏幕快照 2017-07-27 23.42.46.png)
+[Data comic example](https://benjbach.github.io/datacomics/example/test.png.png)
 
