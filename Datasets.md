@@ -1,5 +1,6 @@
 Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_ZuqZ5hRLWzleHykcEIQqw77_eG734
 
+The below links provide extensive data sets and visualizations.
 
 * Global Health data from Gapminder: http://gapminder.org
 * Our world in data: https://ourworldindata.org
