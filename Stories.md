@@ -15,6 +15,18 @@ Within the Paris climate accord from 2017, the EU and the US have pledged to red
 
 [1] CO2 calculators: https://www.atmosfair.de/en/kompensieren, http://uic.org/ecopassenger
 
+## Global Health (adapted from Hans Rosling and Gapminder.org)
+
+What do you really think about the word in 1962? We can divide the worlds countries into two part: There are industrialized countries with long life in small families and there are developing countries wWith short life in large families. Then what has happened since 1962? 
+
+Let start from 1962 - 1980: People in China had better health in 1970. Thereafter, the family planning had rapidly reduced the family size. Indonesia and India changed quickly towards higher income and smaller families. Countries from Latin America also moved fast towards smaller families. African countries had longer lifes but still large families.
+
+Now let’s look at the next decades from 1980 - 1990. Bangladesh started to put family planning in place in the 80s, which reduced the sizes of families and increased the average income per capita.
+Within the next ten years from 1990 - 2000, African countries suffered a terrible HIV epidemic that reduced their respective life expectancy. During the last fifteen years of rapid growth from 2000 - 2015, African countries have been moving fast towards higher per capita income (on average) and smaller families. 
+
+If we look back to the total period from 1962 to 2015, we see a notable increase in world population every country on earth, but especially in Africa and Asia. Moreover, all countries have moved from low income and large families towards higher income and smaller families.  For example, in 2006, Vietnam has the same life expectancy and the same family size as in the United States! 
+
+However, if we do not look into the data, we underestimate tremendous change in Asia which was in social change before we saw the economical change. Today, we have a completely new word with  small family size and high health level.
 
 
 ## Uganda Aid Program
