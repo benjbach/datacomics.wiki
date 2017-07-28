@@ -15,7 +15,9 @@ Within the Paris climate accord from 2017, the EU and the US have pledged to red
 
 [1] CO2 calculators: https://www.atmosfair.de/en/kompensieren, http://uic.org/ecopassenger
 
-## Global Health (adapted from Hans Rosling and Gapminder.org)
+
+
+## Global Health (adapted from Hans Rosling and https://gapminder.org)
 
 What do you really think about the word in 1962? We can divide the worlds countries into two part: There are industrialized countries with long life in small families and there are developing countries wWith short life in large families. Then what has happened since 1962? 
 
