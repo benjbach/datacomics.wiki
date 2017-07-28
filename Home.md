@@ -1,1 +1,4 @@
-Welcome to the datacomics wiki!
+Welcome to the datacomics wiki! Here, we provide resources for a data-comics workshop. 
+
+* [Stories]
+* [Datasets]
