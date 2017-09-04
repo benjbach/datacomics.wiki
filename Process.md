@@ -1,6 +1,5 @@
 ## Process
-Teaching people how to make data comics. 
-There are several approaches: 
+Teaching people how to make data comics. There are several approaches: 
 
 * **_Start with the story_** This can be a text or a story people invent themselves. We have some example stories, that can be altered by a teacher or the participants themselves: Data Stories (data stories). Stories should be short, not longer.In this case, narration involves the sequence of messages, arguments and data points. Also, building a plot of introduction, middle and end are required for a complete script. Furthermore, the optical data representation should depend on the messages, it conveys and follows the principles of making data visualisation. Ultimately, for this stage, the outcomes could be a coherent story in a text with visualisation of involved data sets. 
  
