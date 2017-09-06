@@ -3,4 +3,6 @@ Welcome to the _**Data Comics**_ wiki! Here, we provide resources for a data-com
 * [Data Stories](stories)
 * [Data Sets](datasets)
 * [Process](process)
-* [Design Pattern Cards](designpatterncards)
+* [The Schedual of Workshop](theschedualofworkshop)
+* [The Design Pattern Cards](thedesignpatterncards)
+* [Questionnaire After Workshop](questionnaireafterworkshop)
