@@ -40,6 +40,6 @@ Refinement period?
 
 Public presentation who wants? 
 
-## Wrapup 
+## Wrap up 
 Questionnaire printed
 > 2nd workshop, continue polishing and/or use illustrator in-class? 
