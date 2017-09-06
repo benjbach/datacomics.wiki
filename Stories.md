@@ -1,3 +1,5 @@
+# Text Stories
+
 ## Sleeping Patterns
 
 My name is Zezhong and I slept 47 hours and 46 minutes last week. This week I spent 28% of my time on sleeping. That is an average of 6.8 hours per day. That is not too bad. But, on average I went to bed at 1:35 AM! Monday I slept at 1:20 and woke up at 7:50 AM. Tuesday I slept at 12:46 AM but had trouble falling asleep. I woke up at 7:50 AM that day. Wednesday I slept at 2:13 AM and woke up at 8:09 AM. On Thursday I slept from 1:03 to 8:00 AM. On Friday I slept at 1:07 and woke up at 8:03 AM. On Saturday I slept from 0:13 AM to 7:57 AM. On Sunday I slept at 4:20 AM and woke up at 11:00 AM. 
@@ -38,3 +40,9 @@ Like the most Ugandans, the 14-year-old girl lives in a rural area, in a situati
 ## Alliances before World War I
 
 In 1836 there were imperial powers in Europe. In 1837, Britain signs a contract, supporting Belgium in case of violation of its neutrality. In 1873, the German chancellor Bismarck successfully creates the Three Emperors Alliance between Germany, Austria and Russia, leaving France isolated. However, a few years later in 1879, increasing border disputes lead to the cancellation of that alliance. Later in 1879, a dual alliance is formed between Germany and Austria. In 1882, Italy joins Germany and Austria forming the Triple Alliance. France remains under pressure to escape isolation. In 1894, the Franco-Russian Alliance is formed. In 1904, the Entente Cordiale is formed between France and the UK.  In 1907 the Triple Entente is formed between France, UK, and Russia. Most important European powers are divided into two major alliances. On the Balkan, Serbia, Austria Greece and the Ottoman empire gamble for influence. On June 28th, 1907, Archduke Franz Ferdinand of Austria is assassinated in Serbia while visiting Sarajevo. Austria accuses Serbian officials of being involved in the incident, aiming to annex Serbia. Russia wants Serbia to remain independent from Austria. During July 1914, European powers try to find a diplomatic solution, called the “July Crisis.” However on July 23rd, 1914, Austria imposes ultimatum on Serbia. On July 28th, rejection of the ultimatum leads to the first open war. On August 1st, German mobilization is rapid and by August 3rd, they are aiming to preempt a French attack. Immediately after attacking Belgium on August 4th, Britain declares war on Germany, following its contract with Belgium from 1837. On August 6th, 1 month after the assassination of the Austrian prince, most European powers are at war. Italy Leaves the Triple Alliance. 
+
+# Video Stories
+
+* The Economist-Migration: https://www.youtube.com/watch?v=hcoOENLfpUI
+* Hans Rosling: https://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen#t-293278
+* The Fallen of World War two: https://www.youtube.com/watch?v=DwKPFT-RioU
