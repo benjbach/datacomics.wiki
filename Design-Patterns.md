@@ -4,6 +4,8 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXTU9U
 
 ### Overview & Detail
 
+![Pattern picture](https://drive.google.com/open?id=0B4NT53pZkCtnT0tVaUZ4OU1fdmc)
+
 **Definition:** This pattern starts with a potentially complex and detailed visualization in a single panel (_overview panel_). Consequent panels (_detail panels_) will refer to this visualization and explain details important for the story. 
 
 **Examples:** If the visualization is complex, it may require a larger panel and potentially can span an entire page (see [Monoframe](#monoframe)). 
