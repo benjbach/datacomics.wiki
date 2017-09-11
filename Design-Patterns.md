@@ -1,5 +1,7 @@
 This site contains a list of comic design patterns. Each pattern is described by a name, a description and examples.
 
+The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXTU9UNHJfd3haaHM/view?usp=sharing
+
 ### Overview and detail: 
 Show overview visualization, then explain details/patterns in this visualization
 
