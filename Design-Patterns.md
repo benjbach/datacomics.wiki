@@ -2,13 +2,18 @@ This site contains a list of comic design patterns. Each pattern is described by
 
 The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXTU9UNHJfd3haaHM/view?usp=sharing
 
-### Overview and detail: 
+### Overview & Detail
 
-**Definition**: This pattern starts with a potentially complex and detailed visualization in a single panel. Consequent panels will refer to this visualization and explain details important for the story. 
+**Definition:** This pattern starts with a potentially complex and detailed visualization in a single panel (_overview panel_). Consequent panels (_detail panels_) will refer to this visualization and explain details important for the story. 
 
-**Examples**: If the visualization is complex, it may require a larger panel and potentially can span an entire page (see [Monoframe](#monoframe)).
+**Examples:** If the visualization is complex, it may require a larger panel and potentially can span an entire page (see [Monoframe](#monoframe)). 
 
-### The-larger-picture: 
+
+
+### The Larger Picture: 
+
+**Definition:** This pattern consists of a panel that sums up details explained in earlier panels. For example, it can show the entire data set in a single picture while the previous panels have been showing individual facets of the data. This pattern can be seen as the inverse of [Overview & Detail](#overview&detail), 
+
 Finish off with large visualization, repeating previous messages.
 
 ### Question and answer: 
