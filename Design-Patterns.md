@@ -13,6 +13,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXTU9U
 
 
 ### The Larger Picture: 
+![Pattern picture](https://raw.githubusercontent.com/benjbach/datacomics/master/patterns/TheLargerPicture.png)
 
 **Definition:** This pattern consists of a panel that sums up details explained in earlier panels. For example, it can show the entire data set in a single picture while the previous panels have been showing individual facets of the data. This pattern can be seen as the inverse of [Overview & Detail](#overview&detail), 
 
