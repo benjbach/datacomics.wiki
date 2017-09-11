@@ -3,7 +3,10 @@ This site contains a list of comic design patterns. Each pattern is described by
 The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXTU9UNHJfd3haaHM/view?usp=sharing
 
 ### Overview and detail: 
-Show overview visualization, then explain details/patterns in this visualization
+
+**Definition**: This pattern starts with a potentially complex and detailed visualization in a single panel. Consequent panels will refer to this visualization and explain details important for the story. 
+
+**Examples**: If the visualization is complex, it may require a larger panel and potentially can span an entire page (see [Monoframe](#monoframe)).
 
 ### The-larger-picture: 
 Finish off with large visualization, repeating previous messages.
