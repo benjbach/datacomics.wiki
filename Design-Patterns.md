@@ -17,10 +17,10 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXTU9U
 
 **Definition:** This pattern consists of a panel that sums up details explained in earlier panels. For example, it can show the entire data set in a single picture while the previous panels have been showing individual facets of the data. This pattern can be seen as the inverse of [Overview & Detail](#overview&detail), 
 
-Finish off with large visualization, repeating previous messages.
 
 ### Question and answer: 
 Pose question, answer with visualization, eventual resolution 
+
 
 ### Visualization build-up
 Build-up visualization piecewise by explaining the visual encoding
