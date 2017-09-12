@@ -16,3 +16,9 @@ What’s really warming the world? https://www.bloomberg.com/graphics/2015-whats
 * The water we eat: http://thewaterweeat.com
 * Global income distribution: https://www.gapminder.org/videos/gapmindervideos/gapcast-4-globalization/
 
+
+## Infographics
+
+* Federal Budget 1: https://visual.ly/community/infographic/politics/death-and-taxes-2014-us-federal-budget
+* Federal Budget 2: http://images.wookmark.com/96600_post1_new.jpg
+* 
