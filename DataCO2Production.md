@@ -1,10 +1,10 @@
 # Global CO2 Production
 
 This data comes from the following sources:
-* https://www.theguardian.com/news/datablog/2011/jan/31/world-carbon-dioxide-emissions-country-data-co2
+* Story: https://www.theguardian.com/news/datablog/2011/jan/31/world-carbon-dioxide-emissions-country-data-co2
 * http://health.oregonstate.edu/labs/spatial-health/research/pure-air
-* http://www.pbl.nl/en/publications/trends-in-global-co2-emissions-2016-report
-* https://www.carbonbrief.org/what-global-co2-emissions-2016-mean-climate-change
+* Story: http://www.pbl.nl/en/publications/trends-in-global-co2-emissions-2016-report
+* Story: https://www.carbonbrief.org/what-global-co2-emissions-2016-mean-climate-change
 
 ### The Carbon cycle
 
