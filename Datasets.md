@@ -11,7 +11,7 @@ The general sources for data have been these:
 * http://www.global-migration.info
 
 ### Visualizations
-[text](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/1990-1995.png)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/1990-1995.png)
 [](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/1995-2000.png)
 [](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/2000-2005.png)
 [](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/2005-2010.png)
