@@ -3,8 +3,7 @@ This site contains a list of comic design patterns. Each pattern is described by
 The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2blFtbDBBVm8/view?usp=sharing
 
 ### Overview & Detail
-
-![Pattern picture](https://raw.githubusercontent.com/benjbach/datacomics/master/patterns/OverviewAndDetail.png)
+<img src="https://raw.githubusercontent.com/benjbach/datacomics/master/patterns/OverviewAndDetail.png" width="30%" height="30%">
 
 **Definition:** This pattern starts with a potentially complex and detailed visualization in a single panel (_overview panel_). Consequent panels (_detail panels_) will refer to this visualization and explain details important for the story. 
 
