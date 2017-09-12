@@ -8,7 +8,13 @@ The general sources for data have been these:
 * http://www.global-migration.info/VID_Global_Migration_Datasheet_web.pdf
 * http://news.bbc.co.uk/1/hi/world/europe/6228236.stm
 
-### Visualizations
+### Historical
+
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/homosapiens.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/majormigrations.png)
+
+
+### Current Global
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/1990-1995.png)
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/1995-2000.png)
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/2000-2005.png)
@@ -19,7 +25,8 @@ The general sources for data have been these:
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/20-largest.png)
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/numbers.png)
 
-# African Migration into Europe
+
+### Europe
 
 This material comes from 
 * the full story is from this 2007 BBC story: http://news.bbc.co.uk/1/hi/world/europe/6228236.stm
@@ -34,6 +41,15 @@ This material comes from
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/routes.png)
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/jot_mare_map_routes-500x500.jpg)
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/percetages.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/migrant-crisis.png)
+
+
+### US
+
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/immigration-1820-us.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/comictoamerica.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/pop4.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/us1840-1920.jpg)
 
 
 
