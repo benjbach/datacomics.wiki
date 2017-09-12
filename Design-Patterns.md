@@ -9,12 +9,18 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 **Examples:** If the visualization is complex, it may require a larger panel and potentially can span an entire page (see [Monoframe](#monoframe)). 
 
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2016.57.28.png" width="30%" height="30%">
+
+
 
 
 ### The Larger Picture: 
 <img src="https://raw.githubusercontent.com/benjbach/datacomics/master/patterns/TheLargerPicture.png" width="30%" height="30%">
 
 **Definition:** This pattern consists of a panel that sums up details explained in earlier panels. For example, it can show the entire data set in a single picture while the previous panels have been showing individual facets of the data. This pattern can be seen as the inverse of [Overview & Detail](#overview&detail). Furthermore, it can provoke new thoughts and offer viewers with space to explore freely. This pattern particularly works when many details or complex relations being depicted previously.  
+
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2017.11.27.png" width="30%" height="30%">
+
 
 
 ### Question and answer: 
@@ -106,4 +112,3 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 ### Monoframe
 **Definition:** Single picture spanning the entire page. [Groensteed] 
-
