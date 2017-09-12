@@ -1,5 +1,26 @@
 Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_ZuqZ5hRLWzleHykcEIQqw77_eG734
 
+# By Topic
+
+## Global Migration
+
+### Sources
+The general sources for data have been these: 
+* https://ourworldindata.org/migration/
+* http://gmdac.iom.int/global-migration-trends-factsheet
+* http://www.global-migration.info
+
+### Visualizations
+[](data/migration/1990-1995.png)
+[](1995-2000.png)
+[](2000-2005.png)
+[](2005-2010.png)
+[](immigrant-share.png)
+
+
+
+# Other sources and data sets
+
 The below links provide extensive data sets and visualizations.
 
 * Global Health data from Gapminder: http://gapminder.org
