@@ -19,7 +19,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 
 ### Question and answer: 
-
+![](https://drive.google.com/file/d/0B1zFhCjto4BXam1KblNVdFhzLTg/view?usp=sharing)
 **Definition:** Start with a question, answer with visualization or eventual resolution. Question & answer could engage an audience and drop a hint of the contents that going to be shown in the comic. Usually, the question is unfamiliar or fallible to the reader, which, stimulates the reader's curiosity and motivate them to discover the facts.
 
 ### Visualization build-up
