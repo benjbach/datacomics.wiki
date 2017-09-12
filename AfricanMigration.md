@@ -12,6 +12,6 @@ This material comes from
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/origin.png)
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/routes.png)
 ![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/jot_mare_map_routes-500x500.jpg)
-![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/percetages.png)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/percetages.jpg)
 
 
