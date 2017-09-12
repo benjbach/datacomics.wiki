@@ -2,7 +2,7 @@ Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_Z
 
 # By Topic
 
-* [Data: Migration](Data:-Global-Migration)
+* [Data: Migration](Data:GlobalMigration)
 
 # Other sources and data sets
 
