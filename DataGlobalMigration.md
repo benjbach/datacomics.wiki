@@ -10,8 +10,8 @@ The general sources for data have been these:
 
 ### Historical
 
-![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/homosapiens.jpg)
-![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/majormigrations.png)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/homosapiens.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/majormigrations.png)
 
 
 ### Current Global
@@ -46,10 +46,10 @@ This material comes from
 
 ### US
 
-![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/immigration-1820-us.jpg)
-![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/comictoamerica.jpg)
-![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/pop4.jpg)
-![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/migration/us1840-1920.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/immigration-1820-us.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/comictoamerica.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/pop4.jpg)
+![](https://raw.githubusercontent.com/benjbach/datacomics/master/data/africanmigration/us1840-1920.jpg)
 
 
 
