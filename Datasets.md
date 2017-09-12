@@ -4,6 +4,7 @@ Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_Z
 
 * [Data: Global Migration](DataGlobalMigration)
 * [African Migration into Europe](DataAfricanMigration)
+* [CO2 production](DataCO2Production)
 
 # Other sources and data sets
 
