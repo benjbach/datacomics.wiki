@@ -3,6 +3,7 @@ Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_Z
 # By Topic
 
 * [Data: Global Migration](DataGlobalMigration)
+* [African Migration into Europe](AfricanMigration)
 
 # Other sources and data sets
 
