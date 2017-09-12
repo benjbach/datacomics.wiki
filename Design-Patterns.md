@@ -19,24 +19,35 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 
 ### Question and answer: 
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/Q%26A.png" width="30%" height="30%">
 
 **Definition:** Start with a question, answer with visualization or eventual resolution. Question & answer could engage an audience and drop a hint of the contents that going to be shown in the comic. Usually, the question is unfamiliar or fallible to the reader, which, stimulates the reader's curiosity and motivate them to discover the facts.
 
 ### Visualization build-up
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/Q%26A.png" width="30%" height="30%">
+
 **Definition:** Build-up visualization piecewise by explaining the visual encoding.Visualization build-up could be applied in versatile occasions. Generally, at the beginning of the comic, it build-up visualization piecewise by guiding the audience to interpret the visual encoding of the inscape,e.g.legend, key dimensions and visual symbols. 
 
 ### Visualization metaphor
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/Q%26A.png" width="30%" height="30%">
+
 **Definition:** Visualization metaphor explains a visualization metaphor in abstract terms (e.g. time curves, confluent graphs). The metaphor used should be objects or mechanisms in daily life or could easily be understood. As a commonly used expression in comics, metaphor increases interest and reduces the difficulty of comprehension. This is especially appropriate when the target reader may feel hard to get the point of what is being expressed, or need to be explained in lengthy explanation. In addition to being easy to understand, metaphor can also make the content easier to remember.
 
 
 
 ### Temporal change
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/Q%26A.png" width="30%" height="30%">
+
 **Definition:** Temporal change shows transitions in time by changing the visualization over time. This pattern indicates the “transition from time to time” in traditional comics by taking out key frames from a series of temporal data visualizations. 
 
 ### Transition
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/Q%26A.png" width="30%" height="30%">
 
 **Definition:** Transition highlights the transition between two states of a visualization or narrative pieces to present temporal changes, logical cohesion, a transformation between two data sets or camera movement.
+
 ### Zoom
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/Q%26A.png" width="30%" height="30%">
+
 **Definition:** Continuously zoom into or out of a visualization to disaggregating or aggregating data (e.g. large network). Zoom provides a possibility of showing a transition between overview and detail in limited space.  
 
 ### Follow-the-hero
