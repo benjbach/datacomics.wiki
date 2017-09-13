@@ -91,7 +91,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 **Examples:**
 
-<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2021.48.11.png" width="40%" height="40%">
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2021.48.11.png" width="50%" height="50%">
 
 ### Multiple-explanations
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/Mult%20exp.png" width="30%" height="30%">
@@ -100,7 +100,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 **Examples:**
 
-<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2021.58.57.png" width="50%" height="50%">
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2021.58.57.png" width="60%" height="60%">
 
 ### Comparison
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/Comp.png" width="30%" height="30%">
