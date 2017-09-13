@@ -9,7 +9,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 **Examples:** If the visualization is complex, it may require a larger panel and potentially can span an entire page (see [Monoframe](#monoframe)). 
 
-<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2016.57.28.png" width="40%" height="40%">
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2016.57.28.png" width="30%" height="30%">
 
 
 
@@ -20,7 +20,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 **Definition:** This pattern consists of a panel that sums up details explained in earlier panels. For example, it can show the entire data set in a single picture while the previous panels have been showing individual facets of the data. This pattern can be seen as the inverse of [Overview & Detail](#overview&detail). Furthermore, it can provoke new thoughts and offer viewers with space to explore freely. This pattern particularly works when many details or complex relations being depicted previously.  
 **Examples:**
 
-<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2017.11.27.png" width="40%" height="40%">
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2017.11.27.png" width="30%" height="30%">
 
 
 
@@ -30,7 +30,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 **Definition:** Start with a question, answer with visualization or eventual resolution. Question & answer could engage an audience and drop a hint of the contents that going to be shown in the comic. Usually, the question is unfamiliar or fallible to the reader, which, stimulates the reader's curiosity and motivate them to discover the facts.
 **Examples:**
 
-<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-28%2019.09.14.png" width="40%" height="40%">
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-28%2019.09.14.png" width="30%" height="30%">
 
 
 ### Visualization build-up
@@ -98,7 +98,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 **Examples:**
 
-<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2021.58.57.png" width="40%" height="40%">
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2021.58.57.png" width="50%" height="50%">
 
 ### Comparison
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/Comp.png" width="30%" height="30%">
@@ -171,7 +171,7 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 
 **Examples:**
 
-<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2017.11.27.png" width="30%" height="30%">
+<img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-25%2017.11.27.png" width="40%" height="40%">
 
 ### Percentage panel
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/perc.png" width="30%" height="30%">
