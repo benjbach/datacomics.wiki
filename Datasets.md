@@ -15,6 +15,8 @@ Each of these pages collects graphics and links to a specific topic,
 * The Fallen of World War two: https://www.youtube.com/watch?v=DwKPFT-RioU
 * Income distribution: https://www.youtube.com/watch?v=QPKKQnijnsM 
 * Global income distribution: https://www.youtube.com/watch?v=uWSxzjyMNpU 
+* If the world would be a village of 100 people: https://www.youtube.com/watch?v=UbffuGZHeR0
+* World population: http://www.gapminder.org/videos/population-growth-explained-with-ikea-boxes/
 
 # Data sources
 
