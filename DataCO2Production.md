@@ -5,6 +5,7 @@ This data comes from the following sources:
 * http://health.oregonstate.edu/labs/spatial-health/research/pure-air
 * Story: http://www.pbl.nl/en/publications/trends-in-global-co2-emissions-2016-report
 * Story: https://www.carbonbrief.org/what-global-co2-emissions-2016-mean-climate-change
+* How many giga tons?: http://www.informationisbeautiful.net/visualizations/how-many-gigatons-of-co2/
 
 ### The Carbon cycle
 
