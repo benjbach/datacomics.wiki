@@ -13,6 +13,8 @@ Each of these pages collects graphics and links to a specific topic,
 * The Economist-Migration: https://www.youtube.com/watch?v=hcoOENLfpUI
 * Hans Rosling: https://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen#t-293278
 * The Fallen of World War two: https://www.youtube.com/watch?v=DwKPFT-RioU
+* Income distribution: https://www.youtube.com/watch?v=QPKKQnijnsM 
+* Global income distribution: https://www.youtube.com/watch?v=uWSxzjyMNpU 
 
 # Data sources
 
