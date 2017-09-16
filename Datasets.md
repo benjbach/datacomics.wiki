@@ -2,6 +2,8 @@ Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_Z
 
 # Infographics by Topic
 
+Each of these pages collects graphics and links to a specific topic,
+
 * [Data: Global Migration](DataGlobalMigration)
 * [CO2 production](DataCO2Production)
 * [Income distribution](IncomeDistribution)
