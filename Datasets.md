@@ -6,8 +6,7 @@ Each of these pages collects graphics and links to a specific topic,
 
 * [Data: Global Migration](DataGlobalMigration)
 * [CO2 production](DataCO2Production)
-* [Income distribution](IncomeDistribution)
-* [Gender Gap](DataGenderGap)
+
 
 # Video Stories
 
