@@ -1,4 +1,4 @@
-Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_ZuqZ5hRLWzleHykcEIQqw77_eG734
+This website contains a set of resources for visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_ZuqZ5hRLWzleHykcEIQqw77_eG734
 
 # Infographics by Topic
 
