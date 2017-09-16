@@ -1,13 +1,19 @@
 Resources of visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_ZuqZ5hRLWzleHykcEIQqw77_eG734
 
-# By Topic
+# Infographics by Topic
 
 * [Data: Global Migration](DataGlobalMigration)
 * [CO2 production](DataCO2Production)
 * [Income distribution](IncomeDistribution)
 * [Gender Gap](DataGenderGap)
 
-# Other sources and data sets
+# Video Stories
+
+* The Economist-Migration: https://www.youtube.com/watch?v=hcoOENLfpUI
+* Hans Rosling: https://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen#t-293278
+* The Fallen of World War two: https://www.youtube.com/watch?v=DwKPFT-RioU
+
+# Data sources
 
 The below links provide extensive data sets and visualizations.
 
