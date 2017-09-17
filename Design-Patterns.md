@@ -183,6 +183,3 @@ The print-out version is here: https://drive.google.com/file/d/0B1zFhCjto4BXU1o2
 **Examples:**
 
 <img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2023.41.11.png" width="40%" height="40%">
-
-### Monoframe
-**Definition:** Single picture spanning the entire page. [Groensteed] 
