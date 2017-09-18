@@ -2,7 +2,7 @@ This site contains a list of comic design patterns. Each pattern is described by
 
 A print version for the cards is here (print double sided): https://drive.google.com/file/d/0B1zFhCjto4BXU1o2blFtbDBBVm8/view?usp=sharing
 
-## Dialog Patterns
+# Dialog Patterns
 
 ### Question and answer: 
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/Q%26A.png" width="30%" height="30%">
@@ -66,7 +66,9 @@ A print version for the cards is here (print double sided): https://drive.google
 
 
 
-## Temporal Patterns
+
+
+# Temporal Patterns
 
 ### Temporal Sequence
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/Tempo.png" width="30%" height="30%">
@@ -107,7 +109,9 @@ A print version for the cards is here (print double sided): https://drive.google
 
 
 
-## Facetted Patterns
+
+
+# Facetted Patterns
 
 ### Contrast
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/Comp.png" width="30%" height="30%">
@@ -152,7 +156,12 @@ A print version for the cards is here (print double sided): https://drive.google
 <img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2023.41.11.png" width="40%" height="40%">
 
 
-## Granular Patterns
+
+
+
+
+
+# Granular Patterns
 
 ### Overview & Detail
 
@@ -185,7 +194,12 @@ A print version for the cards is here (print double sided): https://drive.google
 
 
 
-## Spatial Patterns
+
+
+
+
+
+# Spatial Patterns
 
 ### Walkthrough
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/walkthrough.png" width="30%" height="30%">
