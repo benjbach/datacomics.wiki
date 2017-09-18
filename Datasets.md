@@ -18,7 +18,13 @@ Each of these pages collects graphics and links to a specific topic,
 * If the world would be a village of 100 people: https://www.youtube.com/watch?v=UbffuGZHeR0
 * World population: http://www.gapminder.org/videos/population-growth-explained-with-ikea-boxes/
 
-# Data sources
+
+# Infographics
+
+* Federal Budget 1: https://visual.ly/community/infographic/politics/death-and-taxes-2014-us-federal-budget
+* Federal Budget 2: http://images.wookmark.com/96600_post1_new.jpg
+
+# Other Data sources
 
 The below links provide extensive data sets and visualizations.
 
@@ -36,9 +42,3 @@ What’s really warming the world? https://www.bloomberg.com/graphics/2015-whats
 * The water we eat: http://thewaterweeat.com
 * Global income distribution: https://www.gapminder.org/videos/gapmindervideos/gapcast-4-globalization/
 
-
-## Infographics
-
-* Federal Budget 1: https://visual.ly/community/infographic/politics/death-and-taxes-2014-us-federal-budget
-* Federal Budget 2: http://images.wookmark.com/96600_post1_new.jpg
-* 
