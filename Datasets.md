@@ -1,5 +1,10 @@
 This website contains a set of resources for visualizations: https://docs.google.com/document/d/1ftud_nZf0S5PC_ZuqZ5hRLWzleHykcEIQqw77_eG734
 
+# Text Stories
+
+[Click here](stories) to get to a list with simple textual stories.
+
+
 # Infographics by Topic
 
 Each of these pages collects graphics and links to a specific topic,
