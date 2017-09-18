@@ -2,6 +2,3 @@ Welcome to the _**Data Comics**_ wiki! Here, we provide resources for a data-com
 
 * [Data Stories](Stories)
 * [Data Sets](Datasets)
-* [Process](Process)
-* [The Schedual of Workshop](TheSchedualofWorkshop)
-* [The Design Pattern Cards](TheDesignPatternCards)
