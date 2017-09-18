@@ -75,14 +75,21 @@ A print version for the cards is here (print double sided): https://drive.google
 
 **Definition:** Temporal change shows transitions in time by changing the visualization over time. This pattern indicates the “transition from time to time” in traditional comics by taking out key frames from a series of temporal data vizualizations. 
 
-
 **Examples:**
 
 <img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-09-07%2015.33.34.png" width="40%" height="40%">
 
+### Temporal Grid
 
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/timegrid.png" width="30%" height="30%">
 
+In a temporal grid, each panel shows data at a specific moment in time, e.g. an hour, a day, a month. Panels are laid out in a grid in way that a finer grained time unit (seconds, hours, days) goes horizontally, and and a coarser grained time unit goes vertically (days, weeks, years). A panel is placed at the intersection of both, the finer and coarser grained unit. This pattern is commonly used in information visualization to depict calendars.
 
+### Temporal Nesting
+
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/timenesting.png" width="30%" height="30%">
+
+Temporal consists of panels depicting time spans of different length, e.g. one panel per year and individual panels for each important event in this year. In the temporal nesting panel, this hierarchy is visible in the panel layout: panels for the individual events are nested inside a larger panel showing the changes in the longer time span.  
 
 
 ## Causal Patterns
@@ -114,9 +121,9 @@ A print version for the cards is here (print double sided): https://drive.google
 # Facetted Patterns
 
 ### Contrast
-<img src="https://github.com/benjbach/datacomics/blob/master/patterns/Comp.png" width="30%" height="30%">
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/contrast.png" width="30%" height="30%">
 
-**Definition:** Comparison is associated to flow. It compares two (or more) datasets, visualizations or data elements through split parallel or overlapping panels. By comparing, it could emphasis on quantity, disparity, growth, or position changes. Often, it is used to emphasize differences, as well as to perform similarly. It also reflects the objectivity of Data Comics.
+**Definition:** Contrast is associated to flow. It compares two (or more) datasets, visualizations or data elements through split parallel or overlapping panels. By comparing, it could emphasis on quantity, disparity, growth, or position changes. Often, it is used to emphasize differences, as well as to perform similarly. It also reflects the objectivity of Data Comics.
 
 **Examples:**
 
@@ -157,8 +164,11 @@ A print version for the cards is here (print double sided): https://drive.google
 
 
 
+### Multiple Facets
 
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/multiplefacets.png" width="30%" height="30%">
 
+Panels in this pattern show different facets of the same data sets of alternatively different data sets. Panels are laid out without specific narrative order using a tiled or grid layout. Again, this pattern is commonly found in infographics. In data comics, it can invite a reader to explore. Multiple facets can also be placed into a single linear layout, like pieces in an exhibition.
 
 
 # Granular Patterns
@@ -193,8 +203,18 @@ A print version for the cards is here (print double sided): https://drive.google
 <img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2021.57.38.png" width="40%" height="40%">
 
 
+### Cut-out
+
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/cutout.png" width="30%" height="30%">
+
+The cut-out pattern relates two panels, the one showing a detail from the other. The cut-out pattern can be used in a cascading way, either in a strict linear layout or in a more open layout, e.g. a network layout.
 
 
+### Cut-out
+
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/lens.png" width="30%" height="30%">
+
+In this pattern, one panel is placed ''on top of'' the other panel, acting like an optical lens and magnifying the content in the underlying panel.
 
 
 
