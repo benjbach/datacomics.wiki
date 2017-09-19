@@ -105,6 +105,12 @@ A time overlay overlays smaller panel onto a larger one with a large visualizati
 The state pattern is depicting a series of panels, connected in a network-fashion. Each panel is depicting the data set at a different time point, hence creating state-network. A state-network can show recurrent states as well as arbitrarily complex states in the data set. While the state-network is showing states within the data, panels provide the base for narration and explanation of each state. Linearity in the flow can be achieved through specific flow-marks (numbers, specific arrows) or a layout implying some linear reading order.
 
 
+### Moments
+
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/moments.png" width="30%" height="30%">
+
+The moment pattern shows a set of panels, each showing the data at a different point in time. However, the tiled layout implies that the panels are not in temporal order. Moreover, any specific order can be applied, e.g. to group similar temporal states.
+
 
 # Causal Patterns
 
