@@ -239,10 +239,15 @@ In this pattern, one panel is placed ''on top of'' the other panel, acting like 
 ## Polyptych
 
 ### Walkthrough
+
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/polyptych.png" width="30%" height="30%">
 
 A polyptych describes a set of multiple panels, that share the view into the same world, like a set of windows. The background of all the panels creates a consistent space. This pattern can be used in order to show explanations onto different parts of a larger visualization, e.g. a time series, a network, a map.
 
+### Space-annotation
 
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/spaceannotation.png" width="30%" height="30%">
+
+A space annotation is one (or several) panels, related to elements in another panel while providing information/explanation about these elements. Elements can be points in a scatterplot, lines in a line-chart, nodes in a node-link diagram, etc.
 
 
