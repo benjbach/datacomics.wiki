@@ -230,7 +230,12 @@ In this pattern, one panel is placed ''on top of'' the other panel, acting like 
 
 <img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2023.44.31.png" width="40%" height="40%">
 
+## Polyptych
 
+### Walkthrough
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/polyptych.png" width="30%" height="30%">
+
+A polyptych describes a set of multiple panels, that share the view into the same world, like a set of windows. The background of all the panels creates a consistent space. This pattern can be used in order to show explanations onto different parts of a larger visualization, e.g. a time series, a network, a map.
 
 
 
