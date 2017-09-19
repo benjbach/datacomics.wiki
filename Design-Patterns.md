@@ -111,6 +111,12 @@ The state pattern is depicting a series of panels, connected in a network-fashio
 
 The moment pattern shows a set of panels, each showing the data at a different point in time. However, the tiled layout implies that the panels are not in temporal order. Moreover, any specific order can be applied, e.g. to group similar temporal states.
 
+### Alternative-Tracks
+
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/alternative-tracks.png" width="30%" height="30%">
+
+This pattern uses a branching to show alternative tracks in an otherwise linear layout. Each of the tracks can show a different time or facet of the data. Both tracks can run in parallel, implying alternatives or complementary visualization.
+
 
 # Causal Patterns
 
