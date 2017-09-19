@@ -91,6 +91,12 @@ In a temporal grid, each panel shows data at a specific moment in time, e.g. an 
 
 Temporal consists of panels depicting time spans of different length, e.g. one panel per year and individual panels for each important event in this year. In the temporal nesting panel, this hierarchy is visible in the panel layout: panels for the individual events are nested inside a larger panel showing the changes in the longer time span.  
 
+### Time overlay
+
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/timeoverlay.png" width="30%" height="30%">
+
+A time overlay overlays smaller panel onto a larger one with a large visualization. Each of the smaller panels shows a different temporal state of the data, for the location in the panel. E.g. the large visualization might be a map, or a time-changing network, or a scatterplot. The smaller panels act like time-lenses, showing the data shown in the panels at different timepoints (e.g. one panel shows the underlying data at t1, another at t2). The larger panel provides the context for the smaller panels to act within.
+
 
 ## Causal Patterns
 
