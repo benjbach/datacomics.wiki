@@ -98,7 +98,15 @@ Temporal consists of panels depicting time spans of different length, e.g. one p
 A time overlay overlays smaller panel onto a larger one with a large visualization. Each of the smaller panels shows a different temporal state of the data, for the location in the panel. E.g. the large visualization might be a map, or a time-changing network, or a scatterplot. The smaller panels act like time-lenses, showing the data shown in the panels at different timepoints (e.g. one panel shows the underlying data at t1, another at t2). The larger panel provides the context for the smaller panels to act within.
 
 
-## Causal Patterns
+### States
+
+<img src="https://github.com/benjbach/datacomics/blob/master/patterns/states.png" width="30%" height="30%">
+
+The state pattern is depicting a series of panels, connected in a network-fashion. Each panel is depicting the data set at a different time point, hence creating state-network. A state-network can show recurrent states as well as arbitrarily complex states in the data set. While the state-network is showing states within the data, panels provide the base for narration and explanation of each state. Linearity in the flow can be achieved through specific flow-marks (numbers, specific arrows) or a layout implying some linear reading order.
+
+
+
+# Causal Patterns
 
 ### Visualization Metaphor
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/metaphor.png" width="30%" height="30%">
