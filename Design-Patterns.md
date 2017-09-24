@@ -256,9 +256,8 @@ In this pattern, one panel is placed ''on top of'' the other panel, acting like 
 
 <img src="https://github.com/benjbach/datacomics/blob/master/example/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-07-27%2023.44.31.png" width="40%" height="40%">
 
-## Polyptych
+### Polyptych
 
-### Walkthrough
 
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/polyptych.png" width="30%" height="30%">
 
@@ -269,5 +268,4 @@ A polyptych describes a set of multiple panels, that share the view into the sam
 <img src="https://github.com/benjbach/datacomics/blob/master/patterns/spaceannotation.png" width="30%" height="30%">
 
 A space annotation is one (or several) panels, related to elements in another panel while providing information/explanation about these elements. Elements can be points in a scatterplot, lines in a line-chart, nodes in a node-link diagram, etc.
-
 
